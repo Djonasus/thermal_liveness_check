@@ -1,0 +1,18 @@
+opencv-python
+imutils
+gradio>=4.0.0
+tensorflow
+scikit-learn
+requests
+protobuf>=5.28.0,<6.0.0
+# Для Windows: сначала установите dlib-bin, затем face-recognition без зависимостей
+# pip install dlib-bin
+# pip install --no-deps face-recognition
+# pip install face-recognition-models
+dlib-bin
+face-recognition
+face-recognition-models
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+websocket-client>=1.6.0
+av>=10.0.0
